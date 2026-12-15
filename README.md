@@ -1,47 +1,59 @@
-# Clash Royale Bench
+# System One Arcade
 
-An independent decision-model evaluation harness inspired by [Markov Studios' published protocol](https://www.markovstudios.com/research/clash-royale-bench#arena). It runs model IDs served through the Modaic API, plus two local controls, against an external [crforge](https://github.com/voonhous/crforge) installation. This repository contains evaluation code only. You supply the simulator and matching game tables.
+How well can a decision model play a game when it has to make a new choice every few frames? System One Arcade runs seeded experiments and saves the evidence behind each score.
 
-## Preview the schedule
+| Benchmark | What the model sees | Decision | Score |
+| --- | --- | --- | --- |
+| [Clash Royale](docs/clash.md) | Its own seat's structured board state and card facts | Card and tile together, or wait | Head-to-head Elo and W/L/D |
+| [Pac-Man](docs/pacman.md) | One RGB screen | Joystick direction or release | Mean and median episode score |
+| [Ms. Pac-Man](docs/pacman.md) | One RGB screen | Joystick direction or release | Mean and median episode score |
 
-Python 3.10 or newer suffices for the schedule and offline tests. These commands make no network requests.
+The games run in external environments. This repository contains evaluation code and results. No game binaries or artwork are bundled.
+
+## Quick start
+
+Use Python 3.12. Preview either schedule directly from the checkout without installing a simulator or making API calls.
 
 ```sh
-python3 bench.py mo-2.1 baselabs/mammoth-1 cloudflare/clef
-python3 -m unittest -v
+python3 -m system_one_arcade clash random wait
+python3 -m system_one_arcade pacman mo-2.1 random --episodes 5
 ```
 
-Every pair plays one game per mirror deck (Hog 2.6 and Classic Starter), swapping seats between games. Eight entrants yield 56 games. Each game gets a deterministic seed from the schedule.
-
-## Run matches
-
-Use Java 21 and the [crforge Python installation instructions](https://github.com/voonhous/crforge/blob/983fe2225a092d24d41e5be51a4f12d998a67ea1/python/README.md) at revision `983fe2225a092d24d41e5be51a4f12d998a67ea1`. Build the env distribution and prepare your own compatible tables. Set `CRFORGE` to the absolute checkout path and `TABLES` to the versioned directory containing the tables. From this repository:
+Run a local control experiment with the external [masonicGIT simulator](https://github.com/masonicGIT/pacman). The checkout stays in an ignored directory.
 
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install "$CRFORGE/python"
-# On macOS, point the Python bridge at the JDK.
-if [ "$(uname)" = Darwin ]; then export JAVA_HOME="$(/usr/libexec/java_home -v 21)"; fi
-CRFORGE_INSTALL="$CRFORGE/env/build/install/env" python -m unittest -v
-python bench.py random wait --install "$CRFORGE/env/build/install/env" --tables "$TABLES" --out runs/smoke
+python -m pip install -e '.[pacman]'
+playwright install chromium --only-shell
+git clone https://github.com/masonicGIT/pacman.git .simulators/pacman
+git -C .simulators/pacman checkout 7407174c1d6a38be8cd230577489e39e0873145b
+system-one-arcade pacman random wait --episodes 3 --out runs/controls
+cat runs/controls/report.md
 ```
 
-For a hosted run, set `MODAIC_API_KEY` in your environment. Use a fresh output directory per tournament. Hosted calls incur normal inference charges and a match can make hundreds of requests per player.
+Adding `--out` starts execution. Choose a new directory. Hosted models incur inference costs. Use controls to check your installation before running a tournament.
 
-```sh
-python bench.py mo-2.1 baselabs/mammoth-1 --seed 42 \
-  --install "$CRFORGE/env/build/install/env" --tables "$TABLES" --out runs/pair
-```
+| Model argument | Transport | Environment variable |
+| --- | --- | --- |
+| `random`, `wait` | Local controls | None |
+| `mo-2.1` or a workspace/model ID | Modaic | `MODAIC_API_KEY` |
+| `vercel:provider/model` | Vercel AI Gateway (Clash only) | `AI_GATEWAY_API_KEY` |
+| `openrouter:provider/model` | OpenRouter (Clash only) | `OPENROUTER_API_KEY` |
 
-## Scoring and timing
+## Experiments
 
-Each model sees its own seat's observation. One API request asks whether to play, which slot and tile to use, and how long to sleep. The runner samples up to 48 legal placements per playable slot in action order and maximizes the product of the two choice probabilities over legal pairs. It skips inference when no play is available. The random control plays a sampled legal action every 500 ms when possible. The wait control never plays.
+[Clash Royale · 14 models, 182 games](results/clash/joint-v3/README.md) compares independent decisions, assisted placements and unaided joint choices. The raw match outcomes let you recompute every rating.
 
-The simulator advances five ticks (250 ms) per step. Both seats see the same simulation instant. The runner submits a chosen action one step later if the card and placement are still valid. API wall time is measured separately. A seat submitting an action can next decide on the following step.
+[Pac-Man · browser controls](results/pacman/browser-rgb-v1/report.md) records three seeds for random and idle controls. Two runs produced identical scores and action traces.
 
-- `game-N.jsonl` records setup, table hash, choices, stale moves, submitted actions, request latency and token usage.
-- `matches.jsonl` records completed games. Seat zero scores 1 for a win, 0.5 for a draw and 0 for a loss. Truncation or a simulator fault aborts the run.
-- `leaderboard.json` reports regularized Bradley–Terry ratings centered at 1500 (L2 coefficient 0.25 in natural log odds), call counts, input tokens and median request latency.
+Every completed run writes a schedule and settings to `manifest.json`, per-game JSONL traces, a JSON and CSV leaderboard, and a Markdown table in `report.md`. Keep raw runs local. For a write-up, include the game version, model revisions, protocol, seeds, decision budget, latency and outcomes. Use the same seeds and settings for every entrant. Scores across different games have different units.
 
-Compare ratings within a run. The prompts, tile sampling, scheduling and rating regularization are independent implementation choices. Published Markov ratings are on a separate scale. The optional integration test runs the Java synthetic environment without game tables or API calls. Full ladder matches with hosted inference still require verification.
+## Adding a benchmark
+
+1. Create a game module with `configure(parser)` and `run(args)`. Register it in `system_one_arcade/cli.py`.
+2. Define what a player observes, legal actions, clock, stopping conditions and a versioned protocol. Keep simulator imports lazy so previews work offline.
+3. Use `report.begin` for the schedule, `providers.request` for hosted decisions and `report.finish` for results. Add controls and test the simulator independently of the network.
+4. Add a protocol page and a small reproducible results directory when you publish the experiment.
+
+Run `python -m unittest discover -v` for offline tests. Set `TEST_BROWSER=1` for the external browser integration. Set `TEST_ALE=1` with the optional `ale` extra for Atari integration tests. Set `CRFORGE_INSTALL` with the crforge Python bindings for the synthetic Clash test.

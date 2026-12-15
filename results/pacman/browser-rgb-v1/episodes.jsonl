@@ -1,0 +1,6 @@
+{"model": "random", "seed": 42, "score": 490.0, "steps": 579, "outcome": "game_over"}
+{"model": "wait", "seed": 42, "score": 70.0, "steps": 570, "outcome": "game_over"}
+{"model": "random", "seed": 43, "score": 920.0, "steps": 643, "outcome": "game_over"}
+{"model": "wait", "seed": 43, "score": 70.0, "steps": 570, "outcome": "game_over"}
+{"model": "random", "seed": 44, "score": 480.0, "steps": 458, "outcome": "game_over"}
+{"model": "wait", "seed": 44, "score": 70.0, "steps": 570, "outcome": "game_over"}

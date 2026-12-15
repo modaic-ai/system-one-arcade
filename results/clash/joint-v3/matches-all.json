@@ -1,0 +1,4370 @@
+[
+  {
+    "players": [
+      "mo-2.1",
+      "baselabs/joey-1"
+    ],
+    "deck": "cycle",
+    "seed": 42,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        144,
+        171962
+      ],
+      "baselabs/joey-1": [
+        50,
+        56569
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "mo-2.1"
+    ],
+    "deck": "starter",
+    "seed": 43,
+    "score": 0.0,
+    "duration_ms": 218500,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        38,
+        42871
+      ],
+      "mo-2.1": [
+        79,
+        90576
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "mo-2.1"
+    ],
+    "deck": "cycle",
+    "seed": 44,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        166,
+        263445
+      ],
+      "mo-2.1": [
+        144,
+        165643
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "starter",
+    "seed": 45,
+    "score": 1.0,
+    "duration_ms": 52000,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        16,
+        19481
+      ],
+      "baselabs/groundhog-1": [
+        41,
+        68295
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "baselabs/bison-1"
+    ],
+    "deck": "cycle",
+    "seed": 46,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        142,
+        176152
+      ],
+      "baselabs/bison-1": [
+        116,
+        195685
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "mo-2.1"
+    ],
+    "deck": "starter",
+    "seed": 47,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        96,
+        143248
+      ],
+      "mo-2.1": [
+        78,
+        92568
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "mo-2.1"
+    ],
+    "deck": "cycle",
+    "seed": 48,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      2
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        166,
+        280305
+      ],
+      "mo-2.1": [
+        153,
+        179870
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "starter",
+    "seed": 49,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        81,
+        98193
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        127,
+        236928
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "cycle",
+    "seed": 50,
+    "score": 1.0,
+    "duration_ms": 310500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        300,
+        362840
+      ],
+      "liquid/d1.3-ultra": [
+        270,
+        293206
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "mo-2.1"
+    ],
+    "deck": "starter",
+    "seed": 51,
+    "score": 0.0,
+    "duration_ms": 311000,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        142,
+        148033
+      ],
+      "mo-2.1": [
+        181,
+        250620
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "mo-2.1"
+    ],
+    "deck": "cycle",
+    "seed": 52,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        306,
+        381182
+      ],
+      "mo-2.1": [
+        137,
+        158826
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "starter",
+    "seed": 53,
+    "score": 1.0,
+    "duration_ms": 180250,
+    "crowns": [
+      3,
+      1
+    ],
+    "usage": {
+      "mo-2.1": [
+        78,
+        85536
+      ],
+      "microsoft/decision-1.1": [
+        284,
+        370902
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "google/gemini-decision-1"
+    ],
+    "deck": "cycle",
+    "seed": 54,
+    "score": 1.0,
+    "duration_ms": 289500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        238,
+        287708
+      ],
+      "google/gemini-decision-1": [
+        550,
+        754674
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "mo-2.1"
+    ],
+    "deck": "starter",
+    "seed": 55,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        161,
+        210810
+      ],
+      "mo-2.1": [
+        58,
+        63688
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "mo-2.1"
+    ],
+    "deck": "cycle",
+    "seed": 56,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        91,
+        104030
+      ],
+      "mo-2.1": [
+        114,
+        127535
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "starter",
+    "seed": 57,
+    "score": 0.0,
+    "duration_ms": 191500,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "mo-2.1": [
+        55,
+        63843
+      ],
+      "openai/gpt-6-luna-decisions": [
+        76,
+        88081
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "baseten/mammoth-1"
+    ],
+    "deck": "cycle",
+    "seed": 58,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        131,
+        151040
+      ],
+      "baseten/mammoth-1": [
+        131,
+        184638
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "mo-2.1"
+    ],
+    "deck": "starter",
+    "seed": 59,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        104,
+        142267
+      ],
+      "mo-2.1": [
+        57,
+        61838
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "mo-2.1"
+    ],
+    "deck": "cycle",
+    "seed": 60,
+    "score": 1.0,
+    "duration_ms": 288250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        115,
+        154056
+      ],
+      "mo-2.1": [
+        200,
+        230515
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 61,
+    "score": 1.0,
+    "duration_ms": 309250,
+    "crowns": [
+      2,
+      1
+    ],
+    "usage": {
+      "mo-2.1": [
+        122,
+        143296
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        77,
+        95537
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 62,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        132,
+        147476
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        162,
+        199006
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "mo-2.1"
+    ],
+    "deck": "starter",
+    "seed": 63,
+    "score": 0.0,
+    "duration_ms": 42500,
+    "crowns": [
+      0,
+      3
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        13,
+        14292
+      ],
+      "mo-2.1": [
+        16,
+        20180
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "mo-2.1"
+    ],
+    "deck": "cycle",
+    "seed": 64,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        76,
+        88067
+      ],
+      "mo-2.1": [
+        118,
+        134818
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "starter",
+    "seed": 65,
+    "score": 0.0,
+    "duration_ms": 309500,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "mo-2.1": [
+        96,
+        113672
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        87,
+        107275
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "cycle",
+    "seed": 66,
+    "score": 1.0,
+    "duration_ms": 241000,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        77,
+        86870
+      ],
+      "baselabs/groundhog-1": [
+        228,
+        401067
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "baselabs/joey-1"
+    ],
+    "deck": "starter",
+    "seed": 67,
+    "score": 0.0,
+    "duration_ms": 165500,
+    "crowns": [
+      0,
+      3
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        135,
+        217051
+      ],
+      "baselabs/joey-1": [
+        26,
+        28356
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "baselabs/joey-1"
+    ],
+    "deck": "cycle",
+    "seed": 68,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        140,
+        243242
+      ],
+      "baselabs/joey-1": [
+        61,
+        70018
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "baselabs/bison-1"
+    ],
+    "deck": "starter",
+    "seed": 69,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      0
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        30,
+        33406
+      ],
+      "baselabs/bison-1": [
+        77,
+        126279
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "cycle",
+    "seed": 70,
+    "score": 1.0,
+    "duration_ms": 254500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        81,
+        92713
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        240,
+        513134
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "baselabs/joey-1"
+    ],
+    "deck": "starter",
+    "seed": 71,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      2
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        96,
+        176297
+      ],
+      "baselabs/joey-1": [
+        30,
+        32493
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "baselabs/joey-1"
+    ],
+    "deck": "cycle",
+    "seed": 72,
+    "score": 1.0,
+    "duration_ms": 311250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        290,
+        351720
+      ],
+      "baselabs/joey-1": [
+        110,
+        129157
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "starter",
+    "seed": 73,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        34,
+        37724
+      ],
+      "liquid/d1.3-ultra": [
+        125,
+        123416
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "cycle",
+    "seed": 74,
+    "score": 1.0,
+    "duration_ms": 188500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        55,
+        61388
+      ],
+      "microsoft/decision-1.1": [
+        339,
+        491178
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "baselabs/joey-1"
+    ],
+    "deck": "starter",
+    "seed": 75,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        318,
+        418098
+      ],
+      "baselabs/joey-1": [
+        30,
+        33122
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "baselabs/joey-1"
+    ],
+    "deck": "cycle",
+    "seed": 76,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        430,
+        675443
+      ],
+      "baselabs/joey-1": [
+        51,
+        57233
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "google/gemini-decision-1"
+    ],
+    "deck": "starter",
+    "seed": 77,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      2
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        31,
+        34705
+      ],
+      "google/gemini-decision-1": [
+        115,
+        140181
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "cycle",
+    "seed": 78,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      2
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        50,
+        56097
+      ],
+      "openai/gpt-6-luna-decisions": [
+        102,
+        130291
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "baselabs/joey-1"
+    ],
+    "deck": "starter",
+    "seed": 79,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        88,
+        98628
+      ],
+      "baselabs/joey-1": [
+        31,
+        35198
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "baselabs/joey-1"
+    ],
+    "deck": "cycle",
+    "seed": 80,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        170,
+        277205
+      ],
+      "baselabs/joey-1": [
+        51,
+        57067
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "baseten/mammoth-1"
+    ],
+    "deck": "starter",
+    "seed": 81,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        30,
+        33485
+      ],
+      "baseten/mammoth-1": [
+        131,
+        191206
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 82,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        52,
+        58619
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        65,
+        85281
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "baselabs/joey-1"
+    ],
+    "deck": "starter",
+    "seed": 83,
+    "score": 1.0,
+    "duration_ms": 169000,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        34,
+        37798
+      ],
+      "baselabs/joey-1": [
+        31,
+        34534
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "baselabs/joey-1"
+    ],
+    "deck": "cycle",
+    "seed": 84,
+    "score": 1.0,
+    "duration_ms": 309250,
+    "crowns": [
+      3,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        279,
+        399605
+      ],
+      "baselabs/joey-1": [
+        109,
+        125172
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 85,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        30,
+        33513
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        58,
+        61374
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "cycle",
+    "seed": 86,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        51,
+        59203
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        79,
+        106080
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "baselabs/joey-1"
+    ],
+    "deck": "starter",
+    "seed": 87,
+    "score": 1.0,
+    "duration_ms": 160750,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        47,
+        62836
+      ],
+      "baselabs/joey-1": [
+        24,
+        28231
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "cycle",
+    "seed": 88,
+    "score": 0.0,
+    "duration_ms": 311250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        81,
+        131849
+      ],
+      "baselabs/groundhog-1": [
+        287,
+        460550
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "baselabs/bison-1"
+    ],
+    "deck": "starter",
+    "seed": 89,
+    "score": 0.0,
+    "duration_ms": 311250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        249,
+        387072
+      ],
+      "baselabs/bison-1": [
+        74,
+        115073
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "cycle",
+    "seed": 90,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        296,
+        464979
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        296,
+        609905
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "starter",
+    "seed": 91,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        296,
+        614104
+      ],
+      "baselabs/groundhog-1": [
+        293,
+        447609
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "cycle",
+    "seed": 92,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        92,
+        94760
+      ],
+      "baselabs/groundhog-1": [
+        296,
+        482976
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "starter",
+    "seed": 93,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        291,
+        445737
+      ],
+      "liquid/d1.3-ultra": [
+        78,
+        76741
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "cycle",
+    "seed": 94,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        257,
+        406222
+      ],
+      "microsoft/decision-1.1": [
+        747,
+        978360
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "starter",
+    "seed": 95,
+    "score": 0.0,
+    "duration_ms": 103500,
+    "crowns": [
+      1,
+      3
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        155,
+        192702
+      ],
+      "baselabs/groundhog-1": [
+        87,
+        128026
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "cycle",
+    "seed": 96,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        74,
+        110014
+      ],
+      "baselabs/groundhog-1": [
+        294,
+        479712
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "google/gemini-decision-1"
+    ],
+    "deck": "starter",
+    "seed": 97,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        289,
+        460859
+      ],
+      "google/gemini-decision-1": [
+        81,
+        119368
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "cycle",
+    "seed": 98,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        296,
+        478969
+      ],
+      "openai/gpt-6-luna-decisions": [
+        86,
+        122168
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "starter",
+    "seed": 99,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        75,
+        86026
+      ],
+      "baselabs/groundhog-1": [
+        159,
+        240864
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "cycle",
+    "seed": 100,
+    "score": 0.0,
+    "duration_ms": 238250,
+    "crowns": [
+      1,
+      3
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        223,
+        343184
+      ],
+      "baselabs/groundhog-1": [
+        224,
+        355022
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "baseten/mammoth-1"
+    ],
+    "deck": "starter",
+    "seed": 101,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        171,
+        267455
+      ],
+      "baseten/mammoth-1": [
+        120,
+        187169
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 102,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        167,
+        276029
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        57,
+        72506
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "starter",
+    "seed": 103,
+    "score": 0.0,
+    "duration_ms": 129250,
+    "crowns": [
+      1,
+      3
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        22,
+        23960
+      ],
+      "baselabs/groundhog-1": [
+        110,
+        171916
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "cycle",
+    "seed": 104,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        149,
+        183554
+      ],
+      "baselabs/groundhog-1": [
+        169,
+        271460
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 105,
+    "score": 1.0,
+    "duration_ms": 156250,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        143,
+        225982
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        50,
+        49785
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "cycle",
+    "seed": 106,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      2
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        166,
+        265461
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        80,
+        96521
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "starter",
+    "seed": 107,
+    "score": 1.0,
+    "duration_ms": 205250,
+    "crowns": [
+      3,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        54,
+        66830
+      ],
+      "baselabs/groundhog-1": [
+        175,
+        262622
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "baselabs/bison-1"
+    ],
+    "deck": "cycle",
+    "seed": 108,
+    "score": 0.0,
+    "duration_ms": 310000,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        295,
+        607822
+      ],
+      "baselabs/bison-1": [
+        88,
+        140745
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "starter",
+    "seed": 109,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        106,
+        168325
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        91,
+        154861
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "cycle",
+    "seed": 110,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        78,
+        124439
+      ],
+      "liquid/d1.3-ultra": [
+        80,
+        81230
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "baselabs/bison-1"
+    ],
+    "deck": "starter",
+    "seed": 111,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        86,
+        86965
+      ],
+      "baselabs/bison-1": [
+        73,
+        114323
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "baselabs/bison-1"
+    ],
+    "deck": "cycle",
+    "seed": 112,
+    "score": 1.0,
+    "duration_ms": 311250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        869,
+        1169375
+      ],
+      "baselabs/bison-1": [
+        97,
+        159218
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "starter",
+    "seed": 113,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      0
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        75,
+        111367
+      ],
+      "microsoft/decision-1.1": [
+        518,
+        663204
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "google/gemini-decision-1"
+    ],
+    "deck": "cycle",
+    "seed": 114,
+    "score": 0.0,
+    "duration_ms": 184750,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        97,
+        155604
+      ],
+      "google/gemini-decision-1": [
+        280,
+        377265
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "baselabs/bison-1"
+    ],
+    "deck": "starter",
+    "seed": 115,
+    "score": 1.0,
+    "duration_ms": 255500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        141,
+        205713
+      ],
+      "baselabs/bison-1": [
+        91,
+        149554
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "baselabs/bison-1"
+    ],
+    "deck": "cycle",
+    "seed": 116,
+    "score": 1.0,
+    "duration_ms": 310250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        139,
+        185289
+      ],
+      "baselabs/bison-1": [
+        125,
+        209806
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "starter",
+    "seed": 117,
+    "score": 0.0,
+    "duration_ms": 174000,
+    "crowns": [
+      1,
+      3
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        104,
+        159280
+      ],
+      "openai/gpt-6-luna-decisions": [
+        77,
+        89440
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "baseten/mammoth-1"
+    ],
+    "deck": "cycle",
+    "seed": 118,
+    "score": 1.0,
+    "duration_ms": 310000,
+    "crowns": [
+      2,
+      1
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        136,
+        224344
+      ],
+      "baseten/mammoth-1": [
+        271,
+        391407
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "baselabs/bison-1"
+    ],
+    "deck": "starter",
+    "seed": 119,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      0
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        121,
+        172080
+      ],
+      "baselabs/bison-1": [
+        64,
+        102369
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "baselabs/bison-1"
+    ],
+    "deck": "cycle",
+    "seed": 120,
+    "score": 1.0,
+    "duration_ms": 222000,
+    "crowns": [
+      3,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        78,
+        96308
+      ],
+      "baselabs/bison-1": [
+        133,
+        220815
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 121,
+    "score": 0.0,
+    "duration_ms": 310250,
+    "crowns": [
+      1,
+      2
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        169,
+        263115
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        78,
+        87743
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 122,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        87,
+        144600
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        154,
+        189317
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "baselabs/bison-1"
+    ],
+    "deck": "starter",
+    "seed": 123,
+    "score": 0.0,
+    "duration_ms": 227250,
+    "crowns": [
+      1,
+      2
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        92,
+        95306
+      ],
+      "baselabs/bison-1": [
+        130,
+        209607
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "baselabs/bison-1"
+    ],
+    "deck": "cycle",
+    "seed": 124,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        75,
+        89948
+      ],
+      "baselabs/bison-1": [
+        105,
+        170329
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "starter",
+    "seed": 125,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      2
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        93,
+        146200
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        50,
+        58000
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "cycle",
+    "seed": 126,
+    "score": 0.0,
+    "duration_ms": 312250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        287,
+        576260
+      ],
+      "liquid/d1.3-ultra": [
+        196,
+        209171
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "starter",
+    "seed": 127,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        103,
+        103394
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        132,
+        249813
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "cycle",
+    "seed": 128,
+    "score": 1.0,
+    "duration_ms": 310500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        942,
+        1282525
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        294,
+        603364
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "starter",
+    "seed": 129,
+    "score": 0.0,
+    "duration_ms": 104500,
+    "crowns": [
+      1,
+      3
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        64,
+        117535
+      ],
+      "microsoft/decision-1.1": [
+        162,
+        200389
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "google/gemini-decision-1"
+    ],
+    "deck": "cycle",
+    "seed": 130,
+    "score": 0.0,
+    "duration_ms": 185500,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        154,
+        281170
+      ],
+      "google/gemini-decision-1": [
+        292,
+        362253
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "starter",
+    "seed": 131,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        84,
+        127231
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        296,
+        598120
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "cycle",
+    "seed": 132,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        98,
+        112250
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        156,
+        263175
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "starter",
+    "seed": 133,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        109,
+        204516
+      ],
+      "openai/gpt-6-luna-decisions": [
+        69,
+        82133
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "baseten/mammoth-1"
+    ],
+    "deck": "cycle",
+    "seed": 134,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        168,
+        271355
+      ],
+      "baseten/mammoth-1": [
+        159,
+        233316
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "starter",
+    "seed": 135,
+    "score": 1.0,
+    "duration_ms": 204000,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        195,
+        310576
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        196,
+        394609
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "cycle",
+    "seed": 136,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        65,
+        79918
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        145,
+        234577
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 137,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        83,
+        141133
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        37,
+        42594
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 138,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      2
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        164,
+        270408
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        159,
+        208329
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "starter",
+    "seed": 139,
+    "score": 1.0,
+    "duration_ms": 172750,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        52,
+        54021
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        166,
+        342753
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "cycle",
+    "seed": 140,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        72,
+        90090
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        168,
+        322600
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "starter",
+    "seed": 141,
+    "score": 0.0,
+    "duration_ms": 183250,
+    "crowns": [
+      1,
+      3
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        113,
+        211884
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        51,
+        63664
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "cycle",
+    "seed": 142,
+    "score": 1.0,
+    "duration_ms": 312250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        114,
+        124351
+      ],
+      "microsoft/decision-1.1": [
+        914,
+        1246383
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "starter",
+    "seed": 143,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        442,
+        553068
+      ],
+      "liquid/d1.3-ultra": [
+        60,
+        59278
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "cycle",
+    "seed": 144,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        75,
+        110525
+      ],
+      "liquid/d1.3-ultra": [
+        81,
+        88695
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "google/gemini-decision-1"
+    ],
+    "deck": "starter",
+    "seed": 145,
+    "score": 0.0,
+    "duration_ms": 310500,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        119,
+        122649
+      ],
+      "google/gemini-decision-1": [
+        146,
+        209670
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "cycle",
+    "seed": 146,
+    "score": 0.0,
+    "duration_ms": 311250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        118,
+        128037
+      ],
+      "openai/gpt-6-luna-decisions": [
+        107,
+        144683
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "starter",
+    "seed": 147,
+    "score": 0.0,
+    "duration_ms": 312250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        87,
+        114997
+      ],
+      "liquid/d1.3-ultra": [
+        92,
+        89393
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "cycle",
+    "seed": 148,
+    "score": 0.0,
+    "duration_ms": 311500,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        279,
+        421847
+      ],
+      "liquid/d1.3-ultra": [
+        162,
+        169723
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "baseten/mammoth-1"
+    ],
+    "deck": "starter",
+    "seed": 149,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        93,
+        90088
+      ],
+      "baseten/mammoth-1": [
+        137,
+        208535
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 150,
+    "score": 0.0,
+    "duration_ms": 309750,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        266,
+        290019
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        113,
+        152741
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "starter",
+    "seed": 151,
+    "score": 1.0,
+    "duration_ms": 310500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        74,
+        88067
+      ],
+      "liquid/d1.3-ultra": [
+        217,
+        223815
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "cycle",
+    "seed": 152,
+    "score": 0.0,
+    "duration_ms": 243000,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        196,
+        246359
+      ],
+      "liquid/d1.3-ultra": [
+        192,
+        207089
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 153,
+    "score": 1.0,
+    "duration_ms": 183000,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        131,
+        137203
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        40,
+        39920
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "cycle",
+    "seed": 154,
+    "score": 0.0,
+    "duration_ms": 227500,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        163,
+        170708
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        97,
+        119544
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "starter",
+    "seed": 155,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        47,
+        55552
+      ],
+      "liquid/d1.3-ultra": [
+        119,
+        122210
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "cycle",
+    "seed": 156,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        80,
+        120292
+      ],
+      "microsoft/decision-1.1": [
+        732,
+        973349
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "google/gemini-decision-1"
+    ],
+    "deck": "starter",
+    "seed": 157,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        523,
+        669206
+      ],
+      "google/gemini-decision-1": [
+        89,
+        130336
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "cycle",
+    "seed": 158,
+    "score": 0.0,
+    "duration_ms": 150000,
+    "crowns": [
+      0,
+      3
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        281,
+        375377
+      ],
+      "openai/gpt-6-luna-decisions": [
+        72,
+        84128
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "starter",
+    "seed": 159,
+    "score": 1.0,
+    "duration_ms": 148250,
+    "crowns": [
+      3,
+      1
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        58,
+        75860
+      ],
+      "microsoft/decision-1.1": [
+        322,
+        427586
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "cycle",
+    "seed": 160,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        167,
+        252206
+      ],
+      "microsoft/decision-1.1": [
+        347,
+        451473
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "baseten/mammoth-1"
+    ],
+    "deck": "starter",
+    "seed": 161,
+    "score": 0.0,
+    "duration_ms": 222500,
+    "crowns": [
+      1,
+      2
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        392,
+        507811
+      ],
+      "baseten/mammoth-1": [
+        166,
+        241486
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 162,
+    "score": 0.0,
+    "duration_ms": 173250,
+    "crowns": [
+      0,
+      3
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        295,
+        375970
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        53,
+        66434
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "starter",
+    "seed": 163,
+    "score": 1.0,
+    "duration_ms": 154000,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        44,
+        53715
+      ],
+      "microsoft/decision-1.1": [
+        298,
+        399382
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "cycle",
+    "seed": 164,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        157,
+        186026
+      ],
+      "microsoft/decision-1.1": [
+        352,
+        467296
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 165,
+    "score": 1.0,
+    "duration_ms": 146750,
+    "crowns": [
+      3,
+      1
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        258,
+        342634
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        41,
+        42208
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "cycle",
+    "seed": 166,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        356,
+        499194
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        84,
+        104910
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "starter",
+    "seed": 167,
+    "score": 1.0,
+    "duration_ms": 159000,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        54,
+        63092
+      ],
+      "microsoft/decision-1.1": [
+        303,
+        400448
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "google/gemini-decision-1"
+    ],
+    "deck": "cycle",
+    "seed": 168,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        85,
+        114495
+      ],
+      "google/gemini-decision-1": [
+        76,
+        113824
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "starter",
+    "seed": 169,
+    "score": 1.0,
+    "duration_ms": 267250,
+    "crowns": [
+      3,
+      1
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        268,
+        389248
+      ],
+      "openai/gpt-6-luna-decisions": [
+        117,
+        139241
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "baseten/mammoth-1"
+    ],
+    "deck": "cycle",
+    "seed": 170,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        314,
+        411303
+      ],
+      "baseten/mammoth-1": [
+        160,
+        221265
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "google/gemini-decision-1"
+    ],
+    "deck": "starter",
+    "seed": 171,
+    "score": 1.0,
+    "duration_ms": 275000,
+    "crowns": [
+      2,
+      1
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        189,
+        266308
+      ],
+      "google/gemini-decision-1": [
+        166,
+        203661
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "google/gemini-decision-1"
+    ],
+    "deck": "cycle",
+    "seed": 172,
+    "score": 1.0,
+    "duration_ms": 223500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        79,
+        99696
+      ],
+      "google/gemini-decision-1": [
+        326,
+        413364
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 173,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        168,
+        232552
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        38,
+        40443
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 174,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        360,
+        516227
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        167,
+        207284
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "google/gemini-decision-1"
+    ],
+    "deck": "starter",
+    "seed": 175,
+    "score": 0.0,
+    "duration_ms": 171000,
+    "crowns": [
+      1,
+      3
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        64,
+        72896
+      ],
+      "google/gemini-decision-1": [
+        108,
+        140894
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "google/gemini-decision-1"
+    ],
+    "deck": "cycle",
+    "seed": 176,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        74,
+        92204
+      ],
+      "google/gemini-decision-1": [
+        329,
+        436812
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "starter",
+    "seed": 177,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        164,
+        219476
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        36,
+        39094
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "baseten/mammoth-1"
+    ],
+    "deck": "cycle",
+    "seed": 178,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        84,
+        100860
+      ],
+      "baseten/mammoth-1": [
+        172,
+        273261
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "starter",
+    "seed": 179,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        95,
+        132901
+      ],
+      "openai/gpt-6-luna-decisions": [
+        65,
+        74341
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "cycle",
+    "seed": 180,
+    "score": 1.0,
+    "duration_ms": 219500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        79,
+        97823
+      ],
+      "openai/gpt-6-luna-decisions": [
+        120,
+        137805
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 181,
+    "score": 1.0,
+    "duration_ms": 186750,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        67,
+        80281
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        39,
+        44001
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 182,
+    "score": 1.0,
+    "duration_ms": 178500,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        92,
+        113462
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        145,
+        175660
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "starter",
+    "seed": 183,
+    "score": 0.0,
+    "duration_ms": 134750,
+    "crowns": [
+      0,
+      3
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        43,
+        48671
+      ],
+      "openai/gpt-6-luna-decisions": [
+        61,
+        74700
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "cycle",
+    "seed": 184,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        83,
+        102127
+      ],
+      "openai/gpt-6-luna-decisions": [
+        107,
+        130415
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "starter",
+    "seed": 185,
+    "score": 1.0,
+    "duration_ms": 88500,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        38,
+        44182
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        12,
+        13219
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 186,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        154,
+        229839
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        54,
+        63166
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "baseten/mammoth-1"
+    ],
+    "deck": "starter",
+    "seed": 187,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        39,
+        44350
+      ],
+      "baseten/mammoth-1": [
+        73,
+        90930
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "baseten/mammoth-1"
+    ],
+    "deck": "cycle",
+    "seed": 188,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        151,
+        184897
+      ],
+      "baseten/mammoth-1": [
+        154,
+        224266
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 189,
+    "score": 1.0,
+    "duration_ms": 178750,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        114,
+        159988
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        57,
+        59926
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "cycle",
+    "seed": 190,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        163,
+        242757
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        77,
+        90868
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "baseten/mammoth-1"
+    ],
+    "deck": "starter",
+    "seed": 191,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        45,
+        50499
+      ],
+      "baseten/mammoth-1": [
+        109,
+        156611
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 192,
+    "score": 0.0,
+    "duration_ms": 201250,
+    "crowns": [
+      1,
+      3
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        181,
+        242378
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        72,
+        84635
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 193,
+    "score": 1.0,
+    "duration_ms": 107750,
+    "crowns": [
+      3,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        27,
+        33469
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        31,
+        31809
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "cycle",
+    "seed": 194,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        60,
+        73994
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        73,
+        87062
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "starter",
+    "seed": 195,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        41,
+        46080
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        33,
+        37635
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 196,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        73,
+        93113
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        164,
+        211275
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "starter",
+    "seed": 197,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        73,
+        76642
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        39,
+        42814
+      ]
+    }
+  },
+  {
+    "players": [
+      "mo-2.1",
+      "cloudflare/clef"
+    ],
+    "deck": "cycle",
+    "seed": 198,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "mo-2.1": [
+        133,
+        159512
+      ],
+      "cloudflare/clef": [
+        69,
+        112240
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "mo-2.1"
+    ],
+    "deck": "starter",
+    "seed": 199,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        56,
+        95199
+      ],
+      "mo-2.1": [
+        61,
+        76826
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/joey-1",
+      "cloudflare/clef"
+    ],
+    "deck": "cycle",
+    "seed": 200,
+    "score": 0.0,
+    "duration_ms": 231500,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "baselabs/joey-1": [
+        72,
+        84723
+      ],
+      "cloudflare/clef": [
+        102,
+        176774
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "baselabs/joey-1"
+    ],
+    "deck": "starter",
+    "seed": 201,
+    "score": 1.0,
+    "duration_ms": 194500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        57,
+        89462
+      ],
+      "baselabs/joey-1": [
+        36,
+        40865
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "baselabs/groundhog-1"
+    ],
+    "deck": "cycle",
+    "seed": 202,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      1
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        78,
+        119606
+      ],
+      "baselabs/groundhog-1": [
+        167,
+        270953
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/groundhog-1",
+      "cloudflare/clef"
+    ],
+    "deck": "starter",
+    "seed": 203,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baselabs/groundhog-1": [
+        295,
+        464530
+      ],
+      "cloudflare/clef": [
+        125,
+        259967
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "baselabs/bison-1"
+    ],
+    "deck": "cycle",
+    "seed": 204,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      0
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        65,
+        112338
+      ],
+      "baselabs/bison-1": [
+        92,
+        149976
+      ]
+    }
+  },
+  {
+    "players": [
+      "baselabs/bison-1",
+      "cloudflare/clef"
+    ],
+    "deck": "starter",
+    "seed": 205,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baselabs/bison-1": [
+        74,
+        118820
+      ],
+      "cloudflare/clef": [
+        78,
+        164244
+      ]
+    }
+  },
+  {
+    "players": [
+      "typesafe-ai/jev-1.14.0",
+      "cloudflare/clef"
+    ],
+    "deck": "cycle",
+    "seed": 206,
+    "score": 0.0,
+    "duration_ms": 184250,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "typesafe-ai/jev-1.14.0": [
+        148,
+        244868
+      ],
+      "cloudflare/clef": [
+        65,
+        97208
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "typesafe-ai/jev-1.14.0"
+    ],
+    "deck": "starter",
+    "seed": 207,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        81,
+        169832
+      ],
+      "typesafe-ai/jev-1.14.0": [
+        296,
+        607592
+      ]
+    }
+  },
+  {
+    "players": [
+      "liquid/d1.3-ultra",
+      "cloudflare/clef"
+    ],
+    "deck": "cycle",
+    "seed": 208,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "liquid/d1.3-ultra": [
+        74,
+        77182
+      ],
+      "cloudflare/clef": [
+        97,
+        206197
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "liquid/d1.3-ultra"
+    ],
+    "deck": "starter",
+    "seed": 209,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        91,
+        186708
+      ],
+      "liquid/d1.3-ultra": [
+        74,
+        77404
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "microsoft/decision-1.1"
+    ],
+    "deck": "cycle",
+    "seed": 210,
+    "score": 1.0,
+    "duration_ms": 200500,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        60,
+        127380
+      ],
+      "microsoft/decision-1.1": [
+        556,
+        745664
+      ]
+    }
+  },
+  {
+    "players": [
+      "microsoft/decision-1.1",
+      "cloudflare/clef"
+    ],
+    "deck": "starter",
+    "seed": 211,
+    "score": 0.0,
+    "duration_ms": 127750,
+    "crowns": [
+      0,
+      3
+    ],
+    "usage": {
+      "microsoft/decision-1.1": [
+        289,
+        386089
+      ],
+      "cloudflare/clef": [
+        34,
+        61515
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "google/gemini-decision-1"
+    ],
+    "deck": "cycle",
+    "seed": 212,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        68,
+        98654
+      ],
+      "google/gemini-decision-1": [
+        293,
+        393428
+      ]
+    }
+  },
+  {
+    "players": [
+      "google/gemini-decision-1",
+      "cloudflare/clef"
+    ],
+    "deck": "starter",
+    "seed": 213,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "google/gemini-decision-1": [
+        76,
+        111695
+      ],
+      "cloudflare/clef": [
+        83,
+        174856
+      ]
+    }
+  },
+  {
+    "players": [
+      "openai/gpt-6-luna-decisions",
+      "cloudflare/clef"
+    ],
+    "deck": "cycle",
+    "seed": 214,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "openai/gpt-6-luna-decisions": [
+        72,
+        79455
+      ],
+      "cloudflare/clef": [
+        72,
+        115478
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "openai/gpt-6-luna-decisions"
+    ],
+    "deck": "starter",
+    "seed": 215,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        65,
+        117571
+      ],
+      "openai/gpt-6-luna-decisions": [
+        97,
+        124103
+      ]
+    }
+  },
+  {
+    "players": [
+      "baseten/mammoth-1",
+      "cloudflare/clef"
+    ],
+    "deck": "cycle",
+    "seed": 216,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "baseten/mammoth-1": [
+        260,
+        411764
+      ],
+      "cloudflare/clef": [
+        119,
+        253084
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "baseten/mammoth-1"
+    ],
+    "deck": "starter",
+    "seed": 217,
+    "score": 0.5,
+    "duration_ms": 307500,
+    "crowns": [
+      0,
+      0
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        93,
+        196392
+      ],
+      "baseten/mammoth-1": [
+        296,
+        465512
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "perplexity/pplx-decider-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 218,
+    "score": 0.0,
+    "duration_ms": 245500,
+    "crowns": [
+      1,
+      2
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        96,
+        170415
+      ],
+      "perplexity/pplx-decider-v1.3": [
+        95,
+        118305
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.3",
+      "cloudflare/clef"
+    ],
+    "deck": "starter",
+    "seed": 219,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.3": [
+        41,
+        47063
+      ],
+      "cloudflare/clef": [
+        55,
+        94305
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "perplexity/pplx-decider-flash-v1.3"
+    ],
+    "deck": "cycle",
+    "seed": 220,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      2,
+      1
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        69,
+        118139
+      ],
+      "perplexity/pplx-decider-flash-v1.3": [
+        158,
+        195498
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-flash-v1.3",
+      "cloudflare/clef"
+    ],
+    "deck": "starter",
+    "seed": 221,
+    "score": 0.0,
+    "duration_ms": 94500,
+    "crowns": [
+      0,
+      3
+    ],
+    "usage": {
+      "perplexity/pplx-decider-flash-v1.3": [
+        21,
+        23135
+      ],
+      "cloudflare/clef": [
+        25,
+        45551
+      ]
+    }
+  },
+  {
+    "players": [
+      "perplexity/pplx-decider-v1.2",
+      "cloudflare/clef"
+    ],
+    "deck": "cycle",
+    "seed": 222,
+    "score": 1.0,
+    "duration_ms": 184250,
+    "crowns": [
+      1,
+      0
+    ],
+    "usage": {
+      "perplexity/pplx-decider-v1.2": [
+        74,
+        89398
+      ],
+      "cloudflare/clef": [
+        72,
+        111327
+      ]
+    }
+  },
+  {
+    "players": [
+      "cloudflare/clef",
+      "perplexity/pplx-decider-v1.2"
+    ],
+    "deck": "starter",
+    "seed": 223,
+    "score": 0.0,
+    "duration_ms": 310000,
+    "crowns": [
+      0,
+      1
+    ],
+    "usage": {
+      "cloudflare/clef": [
+        108,
+        187415
+      ],
+      "perplexity/pplx-decider-v1.2": [
+        89,
+        110049
+      ]
+    }
+  }
+]

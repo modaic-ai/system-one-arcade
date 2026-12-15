@@ -3,3 +3,9 @@ __pycache__/
 .env*
 runs/
 .ruff_cache/
+*.egg-info/
+build/
+dist/
+*.pyc
+
+.simulators/

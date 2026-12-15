@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Match replay · Modaic</title>
+  <style>
+    @font-face {
+      font-family: Plex;
+      src: url(plex.woff2);
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #0d1015;
+      color: #edf2f8;
+      font:
+        13px Plex,
+        monospace;
+      margin: 0;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+    }
+    main {
+      width: min(1120px, 95vw);
+      padding: 16px 0;
+    }
+    header,
+    footer,
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      justify-content: space-between;
+    }
+    header {
+      border-bottom: 1px solid #29323c;
+      padding-bottom: 15px;
+    }
+    b {
+      font-weight: 500;
+    }
+    small,
+    label {
+      color: #94a4b7;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    button,
+    select {
+      font: inherit;
+      background: #181e26;
+      color: inherit;
+      border: 1px solid #303944;
+      padding: 9px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      min-width: 0;
+    }
+    button:hover,
+    select:hover {
+      border-color: #96abc2;
+    }
+    #match {
+      max-width: 65%;
+    }
+    .game {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) min(36vw, 39vh) minmax(0, 1fr);
+      align-items: center;
+      gap: 4%;
+      padding: 18px 0;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      aspect-ratio: 858/1702;
+      background: #141a22;
+      border-radius: 10px;
+    }
+    aside {
+      min-width: 0;
+      line-height: 1.6;
+    }
+    aside:first-child {
+      --team: #69d8ff;
+    }
+    aside:last-child {
+      --team: #ff937a;
+    }
+    h2 {
+      font:
+        500 clamp(15px, 1.9vw, 24px) Plex,
+        monospace;
+      overflow-wrap: anywhere;
+      margin: 3px 0;
+      color: var(--team);
+    }
+    .team {
+      color: var(--team);
+    }
+    .score {
+      font-size: 34px;
+      color: var(--team);
+    }
+    section {
+      border-top: 1px solid #29323c;
+      margin-top: 18px;
+      padding-top: 15px;
+    }
+    .bar {
+      height: 6px;
+      background: #283343;
+      margin: 8px 0 14px;
+    }
+    .bar div {
+      height: 100%;
+      background: var(--team);
+    }
+    .hand {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+    }
+    .hand span {
+      background: #19212b;
+      padding: 7px;
+      border-radius: 3px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    ol {
+      list-style: none;
+      margin: 9px 0 0;
+      padding: 0;
+      height: 115px;
+    }
+    li {
+      display: flex;
+      gap: 15px;
+      color: #9aa8ba;
+      line-height: 23px;
+    }
+    li:first-child {
+      color: var(--team);
+    }
+    #play {
+      background: #d3e8f7;
+      color: #10161b;
+      width: 95px;
+    }
+    footer {
+      border-top: 1px solid #29323c;
+      padding-top: 16px;
+    }
+    input {
+      flex: 1;
+      min-width: 45px;
+      accent-color: #b8e0fc;
+    }
+    #clock {
+      white-space: nowrap;
+    }
+    #status {
+      text-align: center;
+      color: #c0d1de;
+      min-height: 20px;
+      padding-top: 12px;
+    }
+    @media (max-width: 780px) {
+      main {
+        width: 94vw;
+      }
+      .game {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      canvas {
+        grid-column: 1/-1;
+        grid-row: 1;
+        width: min(64vw, 32vh);
+        margin: auto;
+      }
+      aside {
+        font-size: 11px;
+        align-self: start;
+      }
+      section {
+        margin-top: 8px;
+        padding-top: 6px;
+      }
+      .row,
+      footer {
+        gap: 5px;
+      }
+      footer {
+        position: sticky;
+        bottom: 0;
+        background: #0d1015;
+        padding: 10px 0;
+        flex-wrap: wrap;
+      }
+      #seek {
+        order: -1;
+        flex-basis: 100%;
+      }
+      .hand {
+        grid-template-columns: 1fr;
+      }
+      button,
+      select {
+        padding: 7px;
+      }
+      header b {
+        font-size: 11px;
+      }
+      small {
+        letter-spacing: 0;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <b>MODAIC <small> / Match replay</small></b
+      ><select id="match" aria-label="Match"></select>
+    </header>
+    <div class="game">
+      <aside></aside>
+      <canvas
+        width="858"
+        height="1702"
+        aria-label="Match replay, blue at bottom and orange at top"
+      ></canvas>
+      <aside></aside>
+    </div>
+    <footer>
+      <button id="play">Play</button><button id="next">Next play</button
+      ><input
+        id="seek"
+        aria-label="Seek replay"
+        type="range"
+        min="0"
+        value="0"
+      /><span id="clock"></span
+      ><select id="speed" aria-label="Playback speed">
+        <option value=".5">0.5×</option>
+        <option value="1" selected>1×</option>
+        <option value="2">2×</option>
+        <option value="4">4×</option>
+        <option value="8">8×</option>
+      </select>
+    </footer>
+    <div id="status" role="status">Loading replay…</div>
+  </main>
+  <script src="arena.js?v=ice13"></script>
+  <script>
+    const $ = (s) => document.querySelector(s),
+      match = $("#match"),
+      seek = $("#seek"),
+      play = $("#play"),
+      map = $("canvas"),
+      ctx = map.getContext("2d"),
+      panels = [...document.querySelectorAll("aside")],
+      colors = ["#69d8ff", "#ff937a"];
+    const fmt = (t) =>
+      Math.floor(t / 60000) +
+      ":" +
+      String(Math.floor(t / 1000) % 60).padStart(2, "0");
+    const displayNames = {
+      "mo-2.1": "Mo 2.1",
+      "baselabs/joey-1": "Joey 1",
+      "baselabs/bison-1": "Bison 1",
+      "baselabs/groundhog-1": "Groundhog 1",
+      "baseten/mammoth-1": "Mammoth 1",
+      "cloudflare/clef": "Clef",
+      "google/gemini-decision-1": "Gemini Decision 1",
+      "liquid/d1.3-ultra": "Liquid d1.3 Ultra",
+      "microsoft/decision-1.1": "Microsoft Decision 1.1",
+      "openai/gpt-6-luna-decisions": "GPT-6 Luna (Decisions)",
+      "typesafe-ai/jev-1.14.0": "Jev 1.14",
+      "perplexity/pplx-decider-flash-v1.3": "Decider Flash v1.3",
+      "perplexity/pplx-decider-v1.2": "Decider v1.2",
+      "perplexity/pplx-decider-v1.3": "Decider v1.3",
+    };
+    const name = (s) =>
+      displayNames[s] ?? s.split("/").pop().replaceAll("-", " ");
+    let data,
+      t = 0,
+      end = 0,
+      running = false,
+      last = 0,
+      index = -1;
+    function pause() {
+      running = false;
+      play.textContent = t >= end ? "Replay" : "Play";
+    }
+    function go(time) {
+      t = Math.min(end, Math.max(0, time));
+      render();
+      if (t >= end) pause();
+    }
+    function render() {
+      if (!data) return;
+      const n = Math.floor(t / data.step),
+        f = data.frames[n];
+      if (index !== n) {
+        index = n;
+        panels.forEach((p, i) => {
+          const [score, energy, hand] = f[0][i],
+            moves = data.plays[i].filter((m) => m[0] <= t),
+            choice = data.decisions[i].findLast((m) => m[0] <= t);
+          p.innerHTML =
+            '<small class="team">' +
+            (i ? "Top" : "Bottom") +
+            '</small><div class="row"><h2></h2><span class="score">' +
+            score +
+            '</span></div><div class="row"><small>Elixir</small>' +
+            energy.toFixed(1) +
+            ' / 10</div><div class="bar"><div style="width:' +
+            energy * 10 +
+            '%"></div></div><div class="hand"></div><section><div class="row"><small>Last decision</small><small>' +
+            (choice?.[2] != null ? Math.round(choice[2]) + " ms" : "—") +
+            '</small></div><div class="choice"></div></section><section><div class="row"><small>Plays</small>' +
+            moves.length +
+            "</div><ol></ol></section>";
+          p.querySelector("h2").textContent = name(data.players[i]);
+          for (const card of hand) {
+            let el = document.createElement("span");
+            el.textContent = card;
+            p.querySelector(".hand").append(el);
+          }
+          p.querySelector(".choice").textContent = choice?.[1] || "Opening";
+          for (const [ms, card] of moves.slice(-5).reverse()) {
+            let el = document.createElement("li");
+            el.textContent = fmt(ms) + "  ·  " + card;
+            p.querySelector("ol").append(el);
+          }
+        });
+        $("#status").textContent =
+          t === end
+            ? data.score === 0.5
+              ? "Draw"
+              : name(data.players[data.score === 1 ? 0 : 1]) + " wins"
+            : "Recorded match  ·  " +
+              (data.deck === "cycle" ? "Hog 2.6" : "Classic Starter") +
+              "  ·  " +
+              fmt(t) +
+              " elapsed";
+      }
+      seek.value = t;
+      $("#clock").textContent = fmt(t) + " / " + fmt(end);
+      drawScene(f[0]);
+    }
+    function tick(now) {
+      if (running) go(t + (now - last) * Number($("#speed").value));
+      last = now;
+      requestAnimationFrame(tick);
+    }
+    play.onclick = () => {
+      if (!data) return;
+      if (running) return pause();
+      if (t >= end) go(0);
+      running = true;
+      play.textContent = "Pause";
+    };
+    seek.oninput = () => {
+      if (data) go(+seek.value);
+    };
+    $("#next").onclick = () => {
+      if (data)
+        go(
+          Math.min(
+            end,
+            ...data.plays
+              .flat()
+              .map((m) => m[0])
+              .filter((ms) => ms > t),
+          ),
+        );
+    };
+    document.onkeydown = (e) => {
+      if (e.target.closest("select,input,button")) return;
+      if (e.code === "Space") {
+        e.preventDefault();
+        play.click();
+      }
+      if (e.key === "ArrowRight") go(t + 5000);
+      if (e.key === "ArrowLeft") go(t - 5000);
+    };
+    async function load() {
+      const id = match.value;
+      pause();
+      data = null;
+      index = -1;
+      const [replay, scene] = await Promise.all([
+        fetch(id + ".json").then((r) => r.json()),
+        fetch("scene/" + id + ".json").then((r) => r.json()),
+        loaded,
+      ]);
+      if (id !== match.value) return;
+      replay.scene = scene;
+      data = replay;
+      end = (data.frames.length - 1) * data.step;
+      seek.max = end;
+      location.hash = id;
+      go(Number(new URLSearchParams(location.search).get("at")) * 1000 || 0);
+      pause();
+    }
+    match.onchange = () =>
+      load().catch(
+        () => ($("#status").textContent = "Could not load replay data."),
+      );
+    fetch("index.json")
+      .then((r) => r.json())
+      .then((games) => {
+        for (const g of games)
+          match.add(
+            new Option(
+              "#" +
+                g.id +
+                "   " +
+                g.players.map(name).join(" vs ") +
+                "   /   " +
+                g.deck,
+              g.id,
+            ),
+          );
+        if (games.some((g) => g.id === location.hash.slice(1)))
+          match.value = location.hash.slice(1);
+        return load();
+      })
+      .catch(() => ($("#status").textContent = "Could not load replay data."));
+    requestAnimationFrame(tick);
+  </script>
+</html>

@@ -1,0 +1,15 @@
+model,route,elo,wins,losses,draws,cycle_wins,starter_wins,p50_ms,requests,refusals,input_tokens
+perplexity/pplx-decider-v1.3,Vercel,1817.8,22,4,0,13,9,255.7,1568,0,1921238
+openai/gpt-6-luna-decisions,Vercel,1776.1,20,4,2,10,10,334.8,2230,1,2731344
+mo-2.1,Modaic,1701.1,19,7,0,10,9,168.7,3064,0,3634214
+google/gemini-decision-1,Vercel,1683.5,15,4,7,6,9,307.1,5246,0,7236259
+perplexity/pplx-decider-v1.2,Vercel,1666.3,18,8,0,9,9,302.7,1669,0,2028936
+liquid/d1.3-ultra,Vercel,1599.9,13,7,6,5,8,285.3,3537,0,3746480
+cloudflare/clef,OpenRouter,1567.6,11,7,8,7,4,342.3,1983,0,3661857
+baseten/mammoth-1,Vercel,1471.7,11,13,2,3,8,291.1,4313,0,6432524
+baselabs/joey-1,Modaic,1406.5,10,16,0,5,5,153.0,1271,0,1443332
+baselabs/groundhog-1,Modaic,1389.8,5,12,9,2,3,186.2,5451,0,8664863
+baselabs/bison-1,Modaic,1338.2,7,17,2,3,4,208.1,2601,0,4198212
+microsoft/decision-1.1,Vercel,1224.3,4,20,2,2,2,285.0,11300,0,14968845
+perplexity/pplx-decider-flash-v1.3,Vercel,1224.3,5,21,0,4,1,189.7,2857,0,3499173
+typesafe-ai/jev-1.14.0,Vercel,1133.0,1,21,4,1,0,210.7,4746,0,9129088

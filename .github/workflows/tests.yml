@@ -1,0 +1,23 @@
+name: Arcade tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e '.[pacman,ale]' ruff==0.15.12
+      - run: ruff check .
+      - run: ruff format --check .
+      - uses: actions/checkout@v4
+        with:
+          repository: masonicGIT/pacman
+          ref: 7407174c1d6a38be8cd230577489e39e0873145b
+          path: .simulators/pacman
+          persist-credentials: false
+      - run: playwright install --with-deps chromium --only-shell
+      - run: TEST_BROWSER=1 TEST_ALE=1 python -m unittest discover -v

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "system-one-arcade"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Seeded game benchmarks for decision models"
+
+[project.optional-dependencies]
+pacman = ["playwright>=1.50"]
+ale = ["ale-py==0.12.1", "gymnasium==1.4.0", "Pillow>=10"]
+
+[project.scripts]
+system-one-arcade = "system_one_arcade.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["system_one_arcade*"]
+
+[tool.ruff]
+target-version = "py310"
+extend-exclude = ["runs", ".simulators"]
+
+[tool.setuptools.package-data]
+"system_one_arcade.pacman" = ["bridge.js"]

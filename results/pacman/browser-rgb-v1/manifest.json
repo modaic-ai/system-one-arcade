@@ -1,0 +1,41 @@
+{
+  "game": "pacman",
+  "protocol": "browser-rgb-v1",
+  "seed": 42,
+  "models": [
+    "random",
+    "wait"
+  ],
+  "settings": {
+    "frameskip": 4,
+    "max_steps": 4500,
+    "environment": "masonicGIT/pacman",
+    "revision": "7407174c1d6a38be8cd230577489e39e0873145b"
+  },
+  "schedule": [
+    {
+      "model": "random",
+      "seed": 42
+    },
+    {
+      "model": "wait",
+      "seed": 42
+    },
+    {
+      "model": "random",
+      "seed": 43
+    },
+    {
+      "model": "wait",
+      "seed": 43
+    },
+    {
+      "model": "random",
+      "seed": 44
+    },
+    {
+      "model": "wait",
+      "seed": 44
+    }
+  ]
+}
